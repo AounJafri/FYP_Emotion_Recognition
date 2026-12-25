@@ -1,0 +1,11 @@
+__pycache__/
+.venv/
+checkpoints/
+data/
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+*.wav
+*.mp4
+.env

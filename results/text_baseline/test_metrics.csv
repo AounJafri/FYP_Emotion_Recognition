@@ -1,0 +1,7 @@
+metric,value
+test_loss,0.5109570693432269
+test_ua,0.8684418364589902
+test_wa,0.8544891640866873
+test_weighted_f1,0.8580916893383302
+checkpoint_epoch,8.0
+best_validation_weighted_f1,0.8163400734380073
